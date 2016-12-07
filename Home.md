@@ -2,11 +2,11 @@
 
 ##Features##
 - [Grundlagen](https://github.com/AlinaGri/CoolesSpiel/wiki/Grundlagen)
-- [Zukunft](https://github.com/AlinaGrie/CoolesSpiel/wiki/Optionale-Features)
+- [Zukunft](https://github.com/AlinaGri/CoolesSpiel/wiki/Optionale-Features)
 
 ##Anforderungen##
-- [Client/Gui](https://github.com/AlinaGrie/CoolesSpiel/wiki/Anforderungen-Client-GUI)
-- [Server/Spiellogik](https://github.com/AlinaGrie/CoolesSpiel/wiki/Anforderungen-Server)
+- [Client/Gui](https://github.com/AlinaGri/CoolesSpiel/wiki/Anforderungen-Client-GUI)
+- [Server/Spiellogik](https://github.com/AlinaGri/CoolesSpiel/wiki/Anforderungen-Server)
 
 ##Nützliche Links##
 - [Python Docs](https://docs.python.org/2.7/)
