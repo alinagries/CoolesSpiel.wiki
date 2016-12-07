@@ -14,12 +14,12 @@
 
 ##Regelmäßig##
 
-##von allen Spielern##
+###von allen Spielern###
 - Waffe
 - Position/Richtung
 - Zustand(lebendig/tot)
 
-##vom eigenen Spieler##
+###vom eigenen Spieler###
 - Leben
 - Waffe
 
