@@ -1,7 +1,7 @@
 #Willkommen im LK_Projekt Wiki!#
 
 ##Features##
-- [Grundlagen](https://github.com/AlinaGrie/CoolesSpiel/wiki/Grundlagen)
+- [Grundlagen](https://github.com/AlinaGri/CoolesSpiel/wiki/Grundlagen)
 - [Zukunft](https://github.com/AlinaGrie/CoolesSpiel/wiki/Optionale-Features)
 
 ##Anforderungen##
