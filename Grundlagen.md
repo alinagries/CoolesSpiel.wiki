@@ -4,6 +4,7 @@
 ## Spieler: 
 - Spieleranzahl: 2-12 Spieler 
 - Spieleranzahl ist in einem Spiel fest
+- Wenn ein Spieler offline geht, ist er aus der aktuellen Runde ausgeschieden, wenn er wieder online kommt, kann er in der nächsten Runde wieder mit spielen
 
 ## Spielidee: 
 - Runden sind manuell einstellbar
@@ -11,14 +12,9 @@
 - Jeder hat eine feste Waffe
 - Wenn die Lebenskraft weg ist, ist man für die aktuelle Runde ausgeschieden
 
-## Waffe: 
-- Jede Waffe hat: Schaden, Feuerrate 
-- Man wählt sich vor dem Spiel eine feste Waffe aus
-- Man kann andere Waffen einsammeln, nach einer bestimmten Zeit verfällt diese und man bekommt wieder seine feste Waffe zurück
-
 ## Punktesystem: 
 - Lebenskraft am Anfang der Runde: 20 
-- Von Schuss getroffen -1 Lebenskraft 
+- Von Schuss getroffen -2 Lebenskraft 
 
 ## Spielumgebung: 
 - Fester Grundriss 
