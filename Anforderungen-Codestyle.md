@@ -41,7 +41,7 @@ Es werden folgende Kriterien definiert (Ergänzungen dieser Kriterien ist zu jed
 1. Programmdateien enthalten maximal eine Klasse und ggf. mehrere globale Anweisungen und Funktionen im Bereich vor der Klassendefinition.
 2. Programmdateien enthalten in der ersten Zeile eine Code-Page-Zuweisung.
 
-    *Beispiel:* `# -\*- coding: cp1252 -\*-`
+    *Beispiel:* `# -*- coding: cp1252 -*-`
 
 3. Alle Klassenattribute werden im Konstruktor initialisiert.
 4. Ausführbare Programmdateien enthalten eine Startanweisung im Endbereich der Datei.
