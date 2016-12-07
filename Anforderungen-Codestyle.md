@@ -15,7 +15,7 @@ Es werden folgende Kriterien definiert (Ergänzungen dieser Kriterien ist zu jed
 4. **Package** : Ein (- dem Projektordner untergeordneter -) **Ordner** , der **Dateien einer Einheit** enthält.
 5. **Private Methoden / Variablen** : Methoden oder Variablen, welche Dateiintern sind und nicht direkt von außen ansprechbar sind. Eine Bearbeitung kann durch Getter und Setter erfolgen.
 
-*Beispiel:* `self.__posX; getX(); setX(x)`
+    *Beispiel:* `self.__posX; getX(); setX(x)`
 
 ##Programm- und Dateiordnung##
 
