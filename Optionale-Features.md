@@ -7,3 +7,7 @@
 - Lebenskraft regenerieren  
 - Tarnkappen etc. 
 - Minimap
+- Jede Waffe hat: Schaden, Feuerrate
+- Man kann andere Waffen einsammeln, nach einer bestimmten Zeit verfällt diese und man bekommt wieder seine feste Waffe zurück
+- Timer
+- Endmatch
