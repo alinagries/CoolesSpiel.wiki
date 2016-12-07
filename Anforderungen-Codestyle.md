@@ -114,7 +114,7 @@ Hierzu wird `from __future__ import print_function` getätigt.
 
     Dabei ergibt sich folgendes Format:
 
-
+        """
         <Beschreibung der Methode>
 
         parameters:     <Typ: 1. Parameter>; <Beschreibung: 1. Parameter>
@@ -124,6 +124,7 @@ Hierzu wird `from __future__ import print_function` getätigt.
         return values:  <Typ: 1. Rückgabe>; <Beschreibung: 1. Rückgabe>
 
                         <Typ: 2. Rückgabe>; <Beschreibung: 2. Rückgabe>
+        """
 
     *Beispiel:*
 
