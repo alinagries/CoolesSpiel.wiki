@@ -1,0 +1,9 @@
+- Teams 
+- Waffen modifizieren 
+- Fog of War wird berechnet 
+- Neue Spielmodi 
+- Chat und Spielernamen 
+- Punkte wie bei Mario Cart 
+- Lebenskraft regenerieren  
+- Tarnkappen etc. 
+- Minimap
