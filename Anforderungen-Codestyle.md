@@ -97,7 +97,7 @@ Hierzu wird `from __future__ import print_function` getätigt.
 
             """
 
-            Managing multiple Player-objects and Drop-objects in a defined space.`
+            Managing multiple Player-objects and Drop-objects in a defined space.
 
             """
 
