@@ -70,6 +70,7 @@ Es werden folgende Kriterien definiert (Ergänzungen dieser Kriterien ist zu jed
 
     *Beispiel:* `[1, 2, 3]`
 7. **Zwischen** (Klassen- und Methoden-) Definitionen und anderen Definitionen **Leerzeilen** zu setzen.
+
 8.Kommentare im Quelltext erfolgen mithilfe von **Zeilenkommentaren**.
 
     *Beispiel:* `# Here this happens!`
