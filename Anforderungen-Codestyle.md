@@ -72,7 +72,6 @@ Es werden folgende Kriterien definiert (Ergänzungen dieser Kriterien ist zu jed
 7. **Zwischen** (Klassen- und Methoden-) Definitionen und anderen Definitionen **Leerzeilen** zu setzen.
 
 8.Kommentare im Quelltext erfolgen mithilfe von **Zeilenkommentaren**.
-
     *Beispiel:* `# Here this happens!`
 
 9. print-Aufrufe werden als Funktionsaufrufe getätigt (Komptabilität mit Python 3). 
